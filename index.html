@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Rozza Ramdhani</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="text-content">
+                    <h1 data-aos="fade-up">Halo, saya <span class="highlight">Rozza Ramdhani</span>.</h1>
+                    <p data-aos="fade-up" data-aos-delay="200">Saya adalah seorang frontend developer.</p>
+                    <a href="#about" class="btn" data-aos="fade-up" data-aos-delay="600">Pelajari Saya</a>
+                </div>
+                <div class="profile-image-container" data-aos="fade-left" data-aos-delay="400">
+                    <img src="profil.jfif" alt="Foto Profil Rozza Ramdhani">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 data-aos="fade-right">Tentang Saya</h2>
+                <div class="about-content">
+                    <div class="about-text" data-aos="fade-up">
+                        <p>Saya adalah seorang profesional yang bersemangat dalam dunia pengembangan web. Sebagai seorang frontend developer, saya memiliki keahlian dalam menciptakan solusi digital yang menarik dan fungsional. Saya selalu bersemangat untuk mempelajari teknologi baru dan menerapkannya dalam proyek-proyek saya.</p>
+                    </div>
+                    <div class="skills-grid" data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <p>Desain Grafis</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <p>Pengembangan Web</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <p>Database</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <p>Desain Responsif</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 data-aos="fade-right">Proyek Pilihan</h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-aos="zoom-in">
+                        <img src="coming soon1.webp" alt="Proyek 1">
+                        <h3>Desain Aplikasi Mobile</h3>
+                        <p>Sebuah proyek desain UI/UX untuk aplikasi mobile e-commerce.</p>
+                        <a href="#" class="project-link">Lihat Proyek</a>
+                    </div>
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                        <img src="coming soon1.webp" alt="Proyek 2">
+                        <h3>Pengembangan Web Portofolio</h3>
+                        <p>Pembuatan situs web portofolio pribadi responsif.</p>
+                        <a href="#" class="project-link">Lihat Proyek</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container" data-aos="fade-up">
+                <h2>Hubungi Saya</h2>
+                <p>Silakan hubungi saya untuk kolaborasi atau pertanyaan.</p>
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="Nama Anda" required>
+                    <input type="email" id="email" placeholder="Email Anda" required>
+                    <textarea id="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+                <div id="notification" class="notification"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Rozza Ramdhani. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
